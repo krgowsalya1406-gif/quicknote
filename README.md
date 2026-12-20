@@ -47,13 +47,7 @@ QuickNote/
 
 
 
-## 📸 Screenshots
 
-Add your application screenshots here.
-
-| Home Page | Saved Notes |
-|---|---|
-| Add homepage screenshot | Add notes screenshot |
 
 ## 🔒 Security & Validation
 
